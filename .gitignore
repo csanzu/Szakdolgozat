@@ -218,3 +218,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# OTHER
+sdkconfig
+sdkconfig.old
+managed_components/
+*.pem
+*.key
+secrets/
