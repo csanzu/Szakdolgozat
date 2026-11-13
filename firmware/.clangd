@@ -1,0 +1,4 @@
+CompileFlags:
+  CompilationDatabase: C:\Users\csanu\Desktop\SZAKDOLGOZAT\GitHub\Szakdolgozat\firmware\build
+  Remove: [-m*, -f*]
+  BuiltinHeaders: QueryDriver
