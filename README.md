@@ -15,7 +15,7 @@ gantt
     ESP-IDF projektváz (hello_world)        :done, a4, 2026-11-14, 2d
 
     section Backend
-    Backend váz (manifest, letöltés, napló) :active, b1, 2026-11-16, 3d
+    Backend váz  :active, b1, 2026-11-16, 3d
     Aláíró és kiadó script                  :b2, after b1, 2d
 
     section Eszközök
