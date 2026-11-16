@@ -12,10 +12,10 @@ gantt
     Hardver beszerzés      :done, a1, 2026-11-09, 4d
     ESP-IDF install, panel check  :done, a2, 2026-11-10, 3d
     GitHub rep, gitignore               :done, a3, 2026-11-13, 1d
-    ESP-IDF projektváz (hello_world)        :active, a4, 2026-11-14, 2d
+    ESP-IDF projektváz (hello_world)        :done, a4, 2026-11-14, 2d
 
     section Backend
-    Backend váz (manifest, letöltés, napló) :b1, 2026-11-16, 3d
+    Backend váz (manifest, letöltés, napló) :active, b1, 2026-11-16, 3d
     Aláíró és kiadó script                  :b2, after b1, 2d
 
     section Eszközök
