@@ -1,4 +1,6 @@
 # Szakdolgozat
+IoT eszközök biztonságos távoli firmware-frissítési rendszerének fejlesztése
+OTA firmware-disztribúció digitális aláírással, verzióellenőrzéssel, rollback lehetőséggel és eszközazonosítással.
 ```mermaid
 gantt
     title OTA_firm_dist szakdolgozat_1
@@ -34,3 +36,4 @@ gantt
     Átnézés                                 :e4, 2026-11-27, 1d
     Szakdolgozat 1 leadás                   :milestone, m3, 2026-11-28, 0d
 ```
+A diagram a mermaid.live -val készült.
