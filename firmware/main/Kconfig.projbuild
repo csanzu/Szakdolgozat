@@ -1,0 +1,11 @@
+menu "OTA kliens"
+
+    config OTA_WIFI_SSID
+        string "Wi-Fi SSID"
+        default "OTA-TEST"
+
+    config OTA_WIFI_PASSWORD
+        string "Wi-Fi jelszo (WPA2-PSK, 8-63 ASCII karakter)"
+        default "otatestota"
+        help
+endmenu
