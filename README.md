@@ -15,11 +15,11 @@ gantt
     ESP-IDF projektváz (hello_world)        :done, a4, 2026-11-14, 2d
 
     section Backend
-    Backend váz  :active, b1, 2026-11-16, 3d
+    Backend váz                             :active, b1, 2026-12-06, 2d
     Aláíró és kiadó script                  :b2, after b1, 2d
 
     section Eszközök
-    OTA kliens (esp_https_ota)              :active, c1, 2026-11-17, 4d
+    OTA kliens (esp_https_ota)              :active, c1, 2026-12-06, 2d
     Első sikeres frissítés                  :milestone, m1, after c1, 0d
     Aláírás-ellenőrzés és rollback          :c2, after c1, 2d
     Rollback működik                        :milestone, m2, after c2, 0d
@@ -27,13 +27,13 @@ gantt
     section Tesztek
     Tesztkörnyezet (relé, analizátor)       :done, d1, 2026-11-19, 2d
     Biztonsági tesztek                      :d2, after c2, 3d
-    Mérés és kiértékelés                    :d3, 2026-11-25, 2d
+    Mérés és kiértékelés                    :d3, after d2, 2d
 
     section Dolgozat
-    Tervezés, előkészítés                   :e1, 2026-11-07, 3d
-    Irodalom, vázlat                        :e2, 2026-11-10, 10d
-    Dolgozat írás                      :e3, 2026-11-20, 7d
-    Átnézés                                 :e4, 2026-11-27, 1d
-    Szakdolgozat 1 leadás                   :milestone, m3, 2026-11-28, 0d
+    Tervezés, előkészítés                   :done, e1, 2026-11-07, 3d
+    Irodalom, vázlat                        :active, e2, 2026-11-10, 27d
+    Dolgozat írás                           :e3, 2026-12-07, 9d
+    Átnézés                                 :e4, 2026-12-16, 1d
+    Szakdolgozat 1 leadás                   :milestone, m3, 2026-12-17, 0d
 ```
 A diagram a mermaid.live -val készült.
