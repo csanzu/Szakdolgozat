@@ -19,13 +19,13 @@ gantt
     Aláíró és kiadó script                  :b2, after b1, 2d
 
     section Eszközök
-    OTA kliens (esp_https_ota)              :c1, 2026-11-17, 4d
+    OTA kliens (esp_https_ota)              :active, c1, 2026-11-17, 4d
     Első sikeres frissítés                  :milestone, m1, after c1, 0d
     Aláírás-ellenőrzés és rollback          :c2, after c1, 2d
     Rollback működik                        :milestone, m2, after c2, 0d
 
     section Tesztek
-    Tesztkörnyezet (relé, analizátor)       :d1, 2026-11-19, 2d
+    Tesztkörnyezet (relé, analizátor)       :done, d1, 2026-11-19, 2d
     Biztonsági tesztek                      :d2, after c2, 3d
     Mérés és kiértékelés                    :d3, 2026-11-25, 2d
 
