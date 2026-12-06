@@ -19,6 +19,7 @@
 #include "esp_timer.h"
 #include "nvs_flash.h"
 #include "wifi_sta.h"
+#include "time_sync.h"
 
 //cimke naplozashoz:
 static const char *TAG = "app";
@@ -66,6 +67,9 @@ void app_main(void)
 //wifi csatlakozas es check
 	if (wifi_sta_connect(20000) != ESP_OK){
 	ESP_LOGE(TAG, "no Wi-Fi connection");
+	}
+	else if (time_sync(20000) != ESP_OK) {
+	    ESP_LOGE(TAG, "no time");
 	}
 	
 //ciklusos kiiro megoldas, print_info-val

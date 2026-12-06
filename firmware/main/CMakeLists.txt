@@ -1,4 +1,4 @@
-idf_component_register(SRCS "app_main.c" "wifi_sta.c"
+idf_component_register(SRCS "app_main.c" "wifi_sta.c" "time_sync.c"
                        PRIV_REQUIRES
                        	spi_flash
                        	bootloader_support
@@ -10,4 +10,5 @@ idf_component_register(SRCS "app_main.c" "wifi_sta.c"
                        	esp_wifi
                        	nvs_flash
                        	wpa_supplicant
+                       	lwip
                        INCLUDE_DIRS ".")
